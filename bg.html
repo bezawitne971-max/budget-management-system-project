@@ -1,0 +1,426 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Budget Management System</title>
+  <link rel="stylesheet" href="bg.css">
+ </head>
+ <body>
+  
+  <!--  menu -->
+<!--  ☰ menu -->
+<!-- Navigation -->
+  <nav class="navbar">
+    <a href="#home">Home</a>
+    <a href="#photos">photoes</a>
+    <a href="#add-tran ">Add Transactions</a>
+    <a href="#budget">Set Budget</a>
+    <a href="#chart">Expense Chart</a>
+    <a href="#recent">Recent tran.</a>
+    <a href="#transactions">Total tran.</a>
+    <a href="#about">about us</a>
+    <a href="#contact">contact us</a>
+  </nav>
+  
+    
+  <!-- Website Title -->
+<div class="site-title">
+  <h1>Budget Management System</h1>
+  <p>Manage your money wisely</p>
+</div>
+  
+<img src="pic1.png" width="1300" height="800">
+  
+<!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <span class="hero-icon">💰</span>
+      <h2>Take Control of Your Money</h2>
+      
+      <p>  
+<h2>HOW TO MANAGE YOUR MONEY WISELY</h2>
+
+Take control of your money. Build a better financial future!
+
+Managing money is an important life skill. Good money management helps you control your spending, increase your savings, avoid unnecessary expenses, and achieve your financial goals.
+
+<h2>7 Smart Rules for Managing Money</h2>
+
+<h3>1. Create a Monthly Budget</h3>
+
+Plan how much money you receive and how much you can spend each month.
+
+<h3>2. Track Your Income</h3>
+
+Record all the money you receive, such as salary, business income, or other sources.
+
+<h3>3. Control Your Expenses</h3>
+
+Write down everything you spend. Avoid unnecessary purchases and focus on important needs.
+
+<h3>4. Save Money Regularly</h3>
+
+Save a portion of your income every month, even if it is a small amount.
+
+<h3>5. Separate Needs from Wants</h3>
+
+Prioritize essential things such as food, education, transportation, and healthcare before entertainment and luxury items.
+
+<h3>6. Set Financial Goals</h3>
+
+Decide what you want to achieve, such as buying a computer, paying for education, starting a business, or building savings.
+
+<h3>7. Review Your Budget</h3>
+
+Check your monthly income and expenses regularly. Identify where you spend too much and improve your financial plan.
+
+The 50/30/20 Budgeting Rule
+
+A simple budgeting guideline is:
+
+- 50% – Needs: Food, housing, transportation, and essential expenses.
+- 30% – Wants: Entertainment, shopping, and personal interests.
+- 20% – Savings: Emergency savings and future financial goals.
+
+You can adjust these percentages according to your income and personal situation.
+
+Remember!
+
+"Do not save what is left after spending, but spend what is left after saving."
+
+Start today. Plan your money. Control your expenses. Save for tomorrow!
+      
+      </p>
+      <p>
+        Track your income, manage expenses,
+        and achieve your financial goals.
+      </p>
+    </div>
+  </section>
+  
+  <img src="pho1.png" width="1300" height="800"><br>
+  <img src="pic6.png" width="1300" height="800">
+
+<section id="photos" class="section">
+
+  <div class="section-heading">
+    <h2>Money Management Gallery</h2>
+    <p>Learn to manage your money wisely.</p>
+  </div>
+
+  <div class="photo-grid">
+
+    <div class="photo-card">
+      <img src="pic2.png" alt="Budget Planning">
+      <h3>Budget Planning</h3>
+    </div>
+
+    <div class="photo-card">
+      <img src="pic3.png" alt="Save Money">
+      <h3>Save Money</h3>
+    </div>
+
+    <div class="photo-card">
+      <img src="pic4.png" alt="Financial Goals">
+      <h3>Financial Goals</h3>
+    </div>
+
+    <div class="photo-card">
+      <img src="pic5.png" alt="Track Expenses">
+      <h3>Track Expenses</h3>
+    </div>
+
+    <div class="photo-card">
+      <img src="pic7.png" alt="Personal Finance">
+      <h3>Personal Finance</h3>
+    </div>
+
+    <div class="photo-card">
+      <img src="pic8.png" alt="Financial Success">
+      <h3>Financial Success</h3>
+    </div>
+
+  </div>
+</section>
+
+<!-- Page Header -->
+<div id="add-tran">
+  <header class="page-header">
+    <div>
+      <h2>My Financial Dashboard</h2>
+      <p>Monitor your financial activities.</p>
+    </div>
+
+    <button id="addBtn">+ Add Transaction</button>
+  </header>
+</div>
+<!--main content -->
+  <main>
+
+<!-- Summary Cards -->
+    <section class="summary">
+
+      <article class="summary-card">
+        <h3>Total Net Balance</h3>
+        <p id="balance">ETB 0.00</p>
+      </article>
+
+      <article class="summary-card">
+        <h3>Total Income</h3>
+        <p id="income">ETB 0.00</p>
+      </article>
+
+      <article class="summary-card">
+        <h3>Total Expenses</h3>
+        <p id="expenses">ETB 0.00</p>
+      </article>
+    </section>
+
+<!-- Monthly Budget -->
+    <section class="panel" id="budget">
+
+      <div class="section-title">
+        <h2>Monthly Budget</h2>
+        <button class="secondary" id="budgetBtn">
+          Set Budget
+        </button>
+      </div>
+
+      <div class="budget-values">
+        <p>
+          Monthly Spent:
+          <strong id="spent">ETB 0.00</strong>
+        </p>
+
+        <p>
+          Remaining:
+          <strong id="remaining">ETB 0.00</strong>
+        </p>
+      </div>
+
+      <div class="progress">
+        <div id="progressFill"></div>
+      </div>
+
+      <p id="budgetMessage">
+        Set your monthly budget to begin.
+      </p>
+    </section>
+
+<!-- Expense Chart -->
+    <section class="panel" id="chart">
+
+      <h2>Monthly Expense Chart</h2>
+
+      <div class="chart-box">
+        <div id="expenseChart" class="offline-chart">
+          <div class="chart-center">
+            <span>Expenses</span>
+            <strong id="chartTotal">ETB 0.00</strong>
+          </div>
+        </div>
+
+        <div id="chartLegend" class="chart-legend">
+          No expenses yet.
+        </div>
+      </div>
+    </section>
+
+<!-- Recent Transactions -->
+    <section class="panel" id="recent">
+      <h2>Recent Transactions</h2>
+      <div id="recentList">
+        
+        No transactions yet.
+      </div>
+    </section>
+
+<!-- All Transactions -->
+    <section class="panel" id="transactions">
+      <div class="section-title">
+        <h2>All Transactions</h2>
+
+        <select id="filter">
+          <option value="all">All Categories</option>
+          <option>Salary</option>
+          <option>Business</option>
+          <option>Online</option>
+          <option>Food</option>
+          <option>Transport</option>
+          <option>Shopping</option>
+          <option>Education</option>
+          <option>Bills</option>
+          <option>Health</option>
+          <option>Entertainment</option>
+          <option>Other income</option>
+          <option>Other expense </option>
+        </select>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Name</th>
+              <th>Category</th>
+              <th>Date</th>
+              <th>Type</th>
+              <th>Amount</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+
+          <tbody id="transactionRows"></tbody>
+        </table>
+      </div>
+
+      <p id="emptyMessage">
+       No transactions to display.
+      </p>
+    </section>
+  </main>
+  
+<img src="pic9.png" width="1300" height="800">
+  
+<!-- Footer -->
+<section id="contact" class="about">
+  <footer>
+    <h3>Budget Management System</h3>
+      <p id="about">
+    About Us:
+    <a href="ab.html">
+      More Information
+    </a>
+  </p>
+    <p>
+      Contact Us:
+      <a href="co.html">
+        send us email
+      </a>
+    </p>
+    <p>
+      © 2026 Budget Management System.
+      All rights reserved.
+    </p>
+  </footer>
+</section>
+  
+<!-- Add Transaction Dialog -->
+  <dialog id="transactionDialog">
+
+    <form id="transactionForm">
+
+      <h2>Add Transaction</h2>
+
+      <label for="name">
+        Transaction Name
+      </label>
+      <input
+        id="name"
+        type="text"
+        placeholder="Example: monthly salary,Food"
+        maxlength="60"
+        required
+      >
+      <label for="amount">
+        Amount (ETB)
+      </label>
+      <input
+        id="amount"
+        type="number"
+        min="0.01"
+        step="0.01"
+        placeholder="Enter amount"
+        required
+      >
+      <label for="type">
+        Transaction Type
+      </label>
+      <select id="type">
+        <option value="expense">Expense</option>
+        <option value="income">Income</option>
+      </select>
+
+      <label for="category">
+        Category
+      </label>
+      <select id="category">
+        <option>Salary</option>
+        <option>Business</option>
+        <option>Online</option>
+        <option>Food</option>
+        <option>Transport</option>
+        <option>Shopping</option>
+        <option>Education</option>
+        <option>Bills</option>
+        <option>Health</option>
+        <option>Entertainment</option>
+        <option>Other income</option>
+        <option>Other expense</option>
+      </select>
+      
+      <label for="date">
+        Date
+      </label>
+      <input
+        id="date"
+        type="date"
+        required
+      >
+      <div class="dialog-buttons">
+
+        <button type="submit">
+          Save Transaction
+        </button>
+        <button
+          type="button"
+          id="cancelTransaction"
+          class="cancel-btn"
+        >
+          Cancel
+        </button>
+      </div>
+    </form>
+  </dialog>
+
+<!-- Set Budget Dialog -->
+  <dialog id="budgetDialog">
+    <form id="budgetForm">
+      <h2>Set Monthly Budget</h2>
+      
+      <label for="budgetAmount">
+        Budget Amount (ETB)
+      </label>
+      <input
+        id="budgetAmount"
+        type="number"
+        min="0.01"
+        step="0.01"
+        placeholder="Enter monthly budget"
+        required 
+      >
+      <div class="dialog-buttons">
+
+        <button type="submit">
+          Save Budget
+        </button>
+        <button
+          type="button"
+          id="cancelBudget"
+          class="cancel-btn"
+        >
+          Cancel
+        </button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="bg.js"></script>
+  
+  
+  
+</body>
+</html>

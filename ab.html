@@ -1,0 +1,254 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us - Budget Management</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  background: #f4f8fc;
+  color: #243047;
+  line-height: 1.7;
+}
+
+nav{
+  background:white;
+  padding:18px 8%;
+  box-shadow:0 2px 10px #ddd}
+nav a{color:#0879d9;
+  text-decoration:none;
+  font-weight:bold
+}
+.hero {
+  background: green ;
+}
+.hero h1 { font-size: 40px; }
+.hero p {
+  max-width: 650px;
+  margin: 15px auto;
+}
+}
+section {
+  padding: 55px 8%;
+}
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #102d50;
+}
+.about {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.about div { flex: 1; min-width: 250px; }
+.about h2 { color: #087e78; }
+.about img {
+  width: 100%;
+  border-radius: 15px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 20px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px #00000012;
+  transition: .3s;
+}
+.card:hover {
+  transform: translateY(-7px);
+}
+.card h3 { color: #087e78; margin: 10px 0; }
+.icon { font-size: 35px; }
+.mission {
+  background: #e6f5f2;
+  border-radius: 12px;
+  padding: 30px;
+  margin-bottom: 20px;
+}
+.why {
+  background: #102d50;
+  color: white;
+  text-align: center;
+}
+.why h2 { color: #35d39a; }
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 20px;
+  text-align: center;
+}
+footer {
+  background: #102d50;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+footer a { color: #35d39a; }
+button:hover { opacity: .85; }
+@media(max-width:600px) {
+  header { flex-direction: column; gap: 12px; }
+  nav a { margin: 5px; font-size: 13px; }
+  .hero h1 { font-size: 30px; }
+  section { padding: 40px 6%; }
+}
+</style>
+</head>
+
+<body>
+  
+<nav><a href="bg.html">← Home</a></nav>
+<img src="Ga2.jpg" height="800" width="1300">
+
+<div class="hero">
+<h1>About Our System</h1>
+<p>Take control of your money, manage your expenses
+and build a better financial future with our website.</p>
+</div>
+
+<section class="about" id="about">
+<div>
+<h2>Who We Are</h2>
+<p>Budget Management System is a digital platform
+designed to help individuals manage their money
+effectively. It helps users organize income,
+track expenses, plan budgets and understand
+their financial activities.</p>
+<p>Our goal is to make financial management
+simple, smart and accessible for everyone.</p>
+</div>
+<div>
+<img src="pic7.png" height="200" width="360">
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Our Mission & Vision</h2>
+<div class="mission">
+<h3>🎯 Our Mission</h3>
+<p>To help people control their finances,
+reduce unnecessary expenses and make
+better financial decisions.</p>
+</div>
+<div class="mission">
+<h3>🌍 Our Vision</h3>
+<p>To create a future where everyone can
+manage money confidently and achieve
+financial stability.</p>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">Our Services</h2>
+<div class="cards">
+<div class="card">
+<div class="icon">💰</div>
+<h3>Income Tracking</h3>
+<p>Record and monitor all your income
+sources in one place.</p>
+</div>
+<div class="card">
+<div class="icon">💳</div>
+<h3>Expense Tracking</h3>
+<p>Track your spending and understand
+where your money goes.</p>
+</div>
+<div class="card">
+<div class="icon">📊</div>
+<h3>Budget Planning</h3>
+<p>Create a budget and plan how
+to use your money wisely.</p>
+</div>
+<div class="card">
+<div class="icon">📈</div>
+<h3>Financial Reports</h3>
+<p>View financial summaries and
+understand your spending habits.</p>
+</div>
+<div class="card">
+<div class="icon">🐷</div>
+<h3>Savings Goals</h3>
+<p>Set saving targets and work
+towards achieving them.</p>
+</div>
+<div class="card">
+<div class="icon">🔒</div>
+<h3>Financial Control</h3>
+<p>Keep your financial information
+organized and managed responsibly.</p>
+</div>
+</div>
+</section>
+
+<section class="why">
+<h2>Why Choose BudgetCon?</h2>
+<div class="steps">
+<div>
+<h3>⚡ Easy to Use</h3>
+<p>Simple and friendly design.</p>
+</div>
+<div>
+<h3>⏰ Save Time</h3>
+<p>Manage finances quickly.</p>
+</div>
+<div>
+<h3>📉 Reduce Spending</h3>
+<p>Understand unnecessary expenses.</p>
+</div>
+<div>
+<h3>🎯 Reach Goals</h3>
+<p>Plan and achieve financial goals.</p>
+</div>
+</div>
+</section>
+
+<section>
+<h2 class="section-title">How It Works</h2>
+<div class="steps">
+<div class="card">
+<h3>01. Add Income</h3>
+<p>Enter your received money.</p>
+</div>
+<div class="card">
+<h3>02. Record Expenses</h3>
+<p>Enter your daily spending.</p>
+</div>
+<div class="card">
+<h3>03. Set Budget</h3>
+<p>Plan your monthly budget.</p>
+</div>
+<div class="card">
+<h3>04. View Results</h3>
+<p>Check your financial reports.</p>
+</div>
+</div>
+</section>
+
+<footer>
+<p>Smart Budgeting, Better Living.</p>
+<p>© 2026 BudgetCon. All Rights Reserved.</p>
+</footer>
+
+<script>
+function learnMore() {
+  document.getElementById("about").scrollIntoView({
+    behavior: "smooth"
+  });
+}
+</script>
+
+</body>
+</html>
